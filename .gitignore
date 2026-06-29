@@ -39,3 +39,66 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# logs
+*.log
+output.txt
+dev-server.log
+portal_dev.log
+
+# test / e2e
+/test-results/
+/playwright-report/
+/e2e/
+playwright.config.ts
+
+# docs gerados (não são código)
+ANALYSIS_REPORT.md
+AUDIO_ANALYST_UPDATES.md
+CLEANUP_LOG.md
+COMPOSITION_PLAN_EDITOR_GUIDE.md
+DEPLOY_CHECKLIST.md
+ELEVENLABS_INTEGRATION_ANALYSIS.md
+FEATURE_IMPLEMENTATION_SUMMARY.md
+INSTRUMENT_STUDIO_GUIDE.md
+KNOWLEDGE_CONTEXT_API_REPORT.md
+MUSIC_GENERATION_GUIDE.md
+MUSIC_GENERATOR_README.md
+NEXT_STEPS.md
+OFFICIAL_DOCS_OPTIMIZATIONS.md
+OPTIMIZATION_ROADMAP.md
+PERFORMANCE_ANALYSIS.md
+PERFORMANCE_DOCUMENTATION.md
+PHASE_2_COMPLETE.md
+PHASE_6_USER_FEATURES.md
+PLANNER_*.md
+PRODUCTION_DEPLOYMENT_CHECKLIST.md
+PROJECT_NAVIGATION.md
+QUICK_START*.md
+README_MUSIC_GENERATOR.md
+SESSION_WALKTHROUGH.md
+STYLE_SELECTOR_GUIDE.md
+TESTING_CHECKLIST.md
+VIBETEST_QA_REPORT.md
+WALKTHROUGH_*.md
+task*.md
+implementation_plan*.md
+
+# misc runtime
+.codex-backups/
+.opencode/
+.splice-token
+=0.0.25
+composition_plan.json
+generated_music.mp3
+test_payload.json
+test_sdk.js
+verify_prompt.ts
+video_composition.json
+ecosystem.config.js
+setup-pipelines.sh
+/data/
+/docs/
+/scripts/
+/services/
+pnpm-lock.yaml
